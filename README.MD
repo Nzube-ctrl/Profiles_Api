@@ -1,4 +1,4 @@
-Profiles API — HNG Stage 1
+Profiles API 
 A REST API that accepts a name, enriches it using three external APIs (Genderize, Agify, Nationalize), classifies the result, and persists it in PostgreSQL.
 Stack
 
